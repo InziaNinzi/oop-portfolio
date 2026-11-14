@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>김현수 | Portfolio</title>
+  <meta name="description" content="백엔드 개발자 김현수(InziaNinzi)의 포트폴리오 — Node.js, Spring Boot, 데이터·퀀트 리서치">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="#top">Inzia<span>.</span></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#activities">Activities</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="theme" aria-label="테마 전환">◐</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">Backend Engineer · Data & Quant</p>
+      <h1>문제를 구조로 풀고,<br><em>서버</em>로 만드는 김현수입니다.</h1>
+      <p class="lead">한국외국어대학교에서 공부하며 Node.js와 Spring Boot로 백엔드를 만들고,
+        데이터 분석과 퀀트 리서치로 가설을 검증합니다. 동아리와 커뮤니티의 실제 불편을 코드로 해결하는 일을 좋아합니다.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">프로젝트 보기</a>
+        <a class="btn" href="https://github.com/InziaNinzi" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2><span>01</span> About</h2>
+      <div class="about-grid">
+        <div>
+          <p>저는 <b>"실제로 쓰이는 시스템"</b>을 만드는 것에 가장 큰 동기를 느낍니다.
+            스노보드 연합의 시즌 장비 렌탈, 동아리 비품 대여, 카카오톡으로 흩어진 인수인계처럼
+            주변에서 반복되는 불편을 발견하면 데이터 모델과 API로 정리해 봅니다.</p>
+          <p>투자 동아리에서는 퀀트팀으로 활동하며 <b>가설을 세우고, 기각하려고 노력하는</b> 리서치 태도를 배웠습니다.
+            좋은 백테스트 결과를 결론이 아니라 버그 조사의 출발점으로 봅니다.</p>
+        </div>
+        <ul class="facts">
+          <li><span>Name</span>김현수 (Hyunsu Kim)</li>
+          <li><span>School</span>한국외국어대학교 (HUFS)</li>
+          <li><span>Location</span>Seoul, South Korea</li>
+          <li><span>Focus</span>Backend · Data · Quant</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2><span>02</span> Skills</h2>
+      <div class="skills">
+        <div class="skill-card"><h3>Backend</h3><p>Node.js · Spring Boot · Hono · Prisma · Zod</p></div>
+        <div class="skill-card"><h3>Database & Infra</h3><p>MySQL · PostgreSQL(Supabase) · Cloudflare Workers</p></div>
+        <div class="skill-card"><h3>Language</h3><p>Java · TypeScript · JavaScript · Python · C++</p></div>
+        <div class="skill-card"><h3>Data</h3><p>pandas · 통계 검정 · 백테스트 · 다변량분석</p></div>
+        <div class="skill-card"><h3>Frontend</h3><p>Next.js · HTML/CSS</p></div>
+        <div class="skill-card"><h3>Collaboration</h3><p>Git · GitHub · Notion · OpenAPI</p></div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2><span>03</span> Projects</h2>
+      <div class="filters" role="tablist">
+        <button class="on" data-f="all">전체</button>
+        <button data-f="backend">Backend</button>
+        <button data-f="data">Data / Quant</button>
+        <button data-f="etc">Etc</button>
+      </div>
+      <div class="projects">
+        <article class="card" data-cat="backend">
+          <div class="tag">Backend · 2026</div>
+          <h3>Rental API</h3>
+          <p>대학 스노보드 연합의 시즌 장비 렌탈 관리 백엔드. 학교·품목·회원 단위의 대여/반납 흐름과 역할별 PIN 인증, 로그인 잠금 정책을 구현했습니다.
+            키 없이 로컬에서 돌아가는 메모리 저장소 모드를 만들어 프론트 개발자의 진입 장벽을 낮췄습니다.</p>
+          <ul class="stack"><li>Cloudflare Workers</li><li>Hono</li><li>Zod</li><li>Supabase</li><li>Vitest</li><li>OpenAPI 3.1</li></ul>
+        </article>
+
+        <article class="card" data-cat="backend">
+          <div class="tag">Backend · UMC</div>
+          <h3>LearningLM</h3>
+          <p>UMC 프로젝트 LearningLM의 백엔드. 도메인 기반 패키지 구조(auth, flow, storage, library 등)와
+            공통 응답 포맷·전역 예외 처리·Security/CORS/Swagger 설정을 잡았습니다.</p>
+          <ul class="stack"><li>Java 17</li><li>Spring Boot</li><li>Gradle</li><li>Swagger</li></ul>
+        </article>
+
+        <article class="card" data-cat="data">
+          <div class="tag">Quant Research · GVIF</div>
+          <h3>energy-infra-leadlag</h3>
+          <p>원자재(구리·천연가스) → 유틸리티 발주(XLU) → 전력기기 제조(HD현대일렉트릭, 효성중공업 등)로 이어지는
+            밸류체인의 시차 구조를 통계적으로 검정하고, 선행 지표 신호로 타겟 자산을 거래하는 리서치입니다.</p>
+          <ul class="stack"><li>Python</li><li>pandas</li><li>yfinance</li><li>Lead-lag 검정</li></ul>
+        </article>
+
+        <article class="card" data-cat="backend">
+          <div class="tag">Service</div>
+          <h3><a href="https://github.com/InziaNinzi/AiRo-Pass" target="_blank" rel="noopener">AiRo-Pass ↗</a></h3>
+          <p>보드 동아리의 비품을 한곳에서 대여·관리하는 통합 대여관리 시스템. 수기 장부로 관리되던 대여 현황을 서비스로 옮기는 것이 목표입니다.</p>
+          <ul class="stack"><li>대여관리</li><li>동아리 운영</li></ul>
+        </article>
+
+        <article class="card" data-cat="etc">
+          <div class="tag">Automation</div>
+          <h3><a href="https://github.com/InziaNinzi/talk-flow-parser" target="_blank" rel="noopener">talk-flow-parser ↗</a></h3>
+          <p>카카오톡 대화 내보내기 데이터를 파싱해 인수인계 문서용 구조화된 Markdown으로 변환하는 자동화 도구입니다.</p>
+          <ul class="stack"><li>Python</li><li>Parsing</li><li>Markdown</li></ul>
+        </article>
+
+        <article class="card" data-cat="etc">
+          <div class="tag">Game</div>
+          <h3><a href="https://github.com/InziaNinzi/hufs-worldcup-2026" target="_blank" rel="noopener">hufs-worldcup-2026 ↗</a></h3>
+          <p>2026 북중미 월드컵 테마의 1:1 헤드사커 게임. 경기장 배경·국가 선택, 점프/이동 물리와 득점 판정을 구현했습니다.</p>
+          <ul class="stack"><li>Python</li><li>Pygame</li></ul>
+        </article>
+
+        <article class="card" data-cat="etc">
+          <div class="tag">Study</div>
+          <h3><a href="https://github.com/InziaNinzi/data-structure-with-python" target="_blank" rel="noopener">data-structure-with-python ↗</a></h3>
+          <p>"자료구조 - Data Structures with Python" 강의 내용을 정리한 학습 저장소입니다.</p>
+          <ul class="stack"><li>Python</li><li>Data Structures</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="activities">
+      <h2><span>04</span> Activities</h2>
+      <ol class="timeline">
+        <li><time>2026</time><div><h3>GVIF 8기 · 퀀트팀</h3><p>에너지 인프라 밸류체인 lead-lag 리서치 및 보고회 발표</p></div></li>
+        <li><time>2026</time><div><h3>UMC 10기 · HUFS</h3><p>Spring 스터디, LearningLM 프로젝트 백엔드</p></div></li>
+        <li><time>2025</time><div><h3>UMC 9기 · HUFS</h3><p>Node.js 워크북 미션 수행, Git/GitHub 협업 학습</p></div></li>
+      </ol>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2><span>05</span> Contact</h2>
+      <p>협업 제안이나 질문은 언제든 환영합니다.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:kimhyunsu1000@gmail.com">Email</a>
+        <a class="btn" href="https://github.com/InziaNinzi" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.instagram.com/inzia_ninzi/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Hyunsu Kim · Built with plain HTML/CSS and deployed on GitHub Pages</footer>
+  <script src="main.js"></script>
+</body>
+</html>
