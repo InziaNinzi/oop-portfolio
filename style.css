@@ -97,22 +97,44 @@ h3 { margin: 0 0 8px; font-size: 18px; }
 }
 .filters button.on { background: var(--accent-soft); color: var(--accent); border-color: var(--accent); font-weight: 600; }
 
+/* 2차 과제: 검색·정렬·상태 줄 */
+.project-controls { margin-bottom: 24px; }
+.project-controls .filters { margin-bottom: 12px; }
+.controls-row { display: flex; gap: 8px; flex-wrap: wrap; }
+.controls-row input, .controls-row select {
+  font: inherit; font-size: 14px; color: var(--text); background: var(--surface);
+  border: 1px solid var(--line); border-radius: 10px; padding: 7px 12px;
+}
+.controls-row input { flex: 1; min-width: 200px; }
+.controls-row input:focus, .controls-row select:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.status { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 12px 0 0; font-size: 13px; color: var(--muted); }
+.status .link { border: 0; background: none; color: var(--accent); font: inherit; cursor: pointer; text-decoration: underline; padding: 0; }
+.error { margin: 6px 0 0; font-size: 13px; color: #d33a4a; min-height: 0; }
+.error:empty { display: none; }
+.chip, .stack button {
+  font: inherit; font-size: 12px; padding: 3px 10px; border-radius: 999px; cursor: pointer;
+  background: var(--accent-soft); color: var(--accent); font-weight: 600; border: 1px solid transparent;
+}
+.stack button:hover, .stack button.on, .chip.on { border-color: var(--accent); }
+.stack button.on { background: var(--accent); color: var(--surface); }
+.empty { grid-column: 1 / -1; text-align: center; padding: 40px 20px; border: 1px dashed var(--line); border-radius: 16px; color: var(--muted); }
+.empty p { margin: 0 0 16px; }
+
 .projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
 .card {
   background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 24px;
   display: flex; flex-direction: column; transition: transform .2s, border-color .2s;
 }
 .card:hover { transform: translateY(-3px); border-color: var(--accent); }
-.card.hide { display: none; }
 .card h3 a { text-decoration: none; }
 .card h3 a:hover { color: var(--accent); }
 .card p { color: var(--muted); margin: 0 0 16px; flex: 1; }
 .tag { font-size: 12px; font-weight: 700; color: var(--accent); margin-bottom: 6px; letter-spacing: .03em; }
 .stack { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
-.stack li { font-size: 12px; padding: 3px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+.stack li { display: flex; }
 
 .timeline { list-style: none; margin: 0; padding: 0; }
-.timeline li { display: grid; grid-template-columns: 80px 1fr; gap: 16px; padding: 16px 0; border-left: 2px solid var(--line); padding-left: 20px; position: relative; }
+.timeline li { display: grid; grid-template-columns: 110px 1fr; gap: 16px; padding: 16px 0; border-left: 2px solid var(--line); padding-left: 20px; position: relative; }
 .timeline li::before { content: ""; position: absolute; left: -7px; top: 24px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); }
 .timeline time { color: var(--accent); font-weight: 700; }
 .timeline p { margin: 0; color: var(--muted); }

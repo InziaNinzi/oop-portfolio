@@ -1,0 +1,10 @@
+{
+  "name": "oop-portfolio",
+  "private": true,
+  "type": "module",
+  "description": "김현수 포트폴리오 — 객체지향 프로그래밍 2차 과제",
+  "scripts": {
+    "test": "node --test",
+    "start": "python -m http.server 8000"
+  }
+}
